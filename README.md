@@ -1,16 +1,14 @@
-## Hi there 👋
+### 👨‍💻 KhvichaDev | Senior Software Engineer & AI Architect
 
-<!--
-**KhvichaDev/KhvichaDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Bridging Legacy Reliability with AI Innovation.**
 
-Here are some ideas to get you started:
+I am a **Senior Engineer (10+ Yrs)** evolving from robust infrastructure to autonomous AI systems. I don't just write code; I design ecosystems where established tech (PHP/Flutter) powers next-gen intelligence (LLMs/Agents).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ The "Universal" Stack
+
+* **🧠 AI & Orchestration:** Python, Agentic Workflows, RAG Strategies, OpenAI/Gemini API, Subprocess Automation.
+* **🏛️ Core Engineering:** PHP (Kernel-level Architecture), Flutter (Cross-platform), Docker, System Design ("Secure by Design").
+
+> *⚠️ **Code Access:** Most of my work involves proprietary commercial software. Source code for key projects is stored in private repositories but is available for live code review during interviews.*
